@@ -1,20 +1,16 @@
 id,title,url,points,author,comments,hn_link,scraped_at
-50912948,"Rtings discovers TV firmware mentioning their name, used to cheat during testing [video]",https://www.youtube.com/watch?v=1Lka-hNXP74,497,,102,https://news.ycombinator.com/item?id=50912948,2026-12-16T06:52:32+00:00
-50906571,Researcher releases iOS zero-day after no response from Apple,https://github.com/lostfnm/hotd0g,2031,,1045,https://news.ycombinator.com/item?id=50906571,2026-12-16T06:52:32+00:00
-50909348,OpenPilot 1.0,https://blog.comma.ai/openpilot1.0/,757,,290,https://news.ycombinator.com/item?id=50909348,2026-12-16T06:52:32+00:00
-50914441,AI attack tools are making margin calls on tech debt,https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/,123,,79,https://news.ycombinator.com/item?id=50914441,2026-12-16T06:52:32+00:00
-50910525,Privacy and Security Notice: Health100 Personal Health Records Privacy Policy,https://www.health100.com/phr_privacy_policy,363,,103,https://news.ycombinator.com/item?id=50910525,2026-12-16T06:52:32+00:00
-50911482,Gemini Decision 2,https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/,344,,100,https://news.ycombinator.com/item?id=50911482,2026-12-16T06:52:32+00:00
-50913048,We call upon Congress to protect open source and open-weight A.I.,https://openintelligence.foundation/protect-open-models/,651,,240,https://news.ycombinator.com/item?id=50913048,2026-12-16T06:52:32+00:00
-50905666,Go Contributions in the LLM Era,https://go.dev/blog/llm-era,392,,135,https://news.ycombinator.com/item?id=50905666,2026-12-16T06:52:32+00:00
-50906767,The Anthropic and OpenAI SDKs blew up my Go binary size by 75 MB,https://jo3-l.dev/posts/chonky-sdk/,197,,114,https://news.ycombinator.com/item?id=50906767,2026-12-16T06:52:32+00:00
-50905886,Show HN: Dedalus Machines – Putting the E back in EC2,item?id=50905886,117,,54,https://news.ycombinator.com/item?id=50905886,2026-12-16T06:52:32+00:00
-50911359,AI was cheap until we couldn't work without it,https://www.thepricer.org/ai-was-cheap-until-we-couldnt-work-without-it/,177,,219,https://news.ycombinator.com/item?id=50911359,2026-12-16T06:52:32+00:00
-50906148,ZRuby: A Ruby Implementation in Zig,https://github.com/tenderlove/zruby,238,,41,https://news.ycombinator.com/item?id=50906148,2026-12-16T06:52:32+00:00
-50908326,Ask HN: Are you using your co-workers vibecoded tools?,item?id=50908326,306,,258,https://news.ycombinator.com/item?id=50908326,2026-12-16T06:52:32+00:00
-50907779,"Fibmalloc, the new fastest general-purpose memory allocator",https://github.com/rfgplk/fibmalloc,167,,49,https://news.ycombinator.com/item?id=50907779,2026-12-16T06:52:32+00:00
-50901760,Why scientists can't recreate the sound of Stradivarius violins,https://www.openculture.com/2026/12/why-scientists-cant-recreate-the-sound-of-stradivarius-violins-the-mystery-of-their-inimitable-sound.html,100,,179,https://news.ycombinator.com/item?id=50901760,2026-12-16T06:52:32+00:00
-50906026,"Show HN: AMDA – Run CUDA Binaries on AMD GPUs Without ROCm (10 MB, Pure Rust)",https://github.com/cleett/amda,153,,35,https://news.ycombinator.com/item?id=50906026,2026-12-16T06:52:32+00:00
-50906969,Sprites 2,https://docs.fly.io/sprites/sprites-2/overview,132,,84,https://news.ycombinator.com/item?id=50906969,2026-12-16T06:52:32+00:00
-50872035,"Owl attacks persist outside Boston, despite capture of top suspect",https://www.nytimes.com/2026/12/10/us/owl-attacks-brookline-massachusetts.html,168,,123,https://news.ycombinator.com/item?id=50872035,2026-12-16T06:52:32+00:00
-50870037,"Wisdom, believed to be the oldest wild bird, spotted on Hawaiian island",https://apnews.com/article/albatross-oldest-bird-hawaiian-islands-646731ead82f0d3abb03ade0481284b4,180,,78,https://news.ycombinator.com/item?id=50870037,2026-12-16T06:52:32+00:00
+50924202,The end of Anna's Archive,https://annas-archive.gl/,1466,,335,https://news.ycombinator.com/item?id=50924202,2026-12-16T22:00:22+00:00
+50925154,Own Your Phone Initiative,https://www.ownyourphone.org/,296,,77,https://news.ycombinator.com/item?id=50925154,2026-12-16T22:00:22+00:00
+50925298,Gemini Live 1 and Gemini Live Duplex 1,https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/,125,,43,https://news.ycombinator.com/item?id=50925298,2026-12-16T22:00:22+00:00
+50924548,Tapping Don't Allow did not stop an app from accessing camera in iOS,https://dbg.re/posts/cve-2026-86990-cmcapture-camera-permission-bypass/,187,,56,https://news.ycombinator.com/item?id=50924548,2026-12-16T22:00:22+00:00
+50923985,Redis confirms breach: 8.4 MB of backups from 26 customer databases taken,https://redis.io/blog/security-incident-redis-development-systems-122026/,148,,40,https://news.ycombinator.com/item?id=50923985,2026-12-16T22:00:22+00:00
+50921804,AI undermines decades of research on effective problem solving,https://www.fast.ai/posts/2026-12-09-problem-finding/,268,,117,https://news.ycombinator.com/item?id=50921804,2026-12-16T22:00:22+00:00
+50920167,Micron and Apple expand partnership with American-made memory,https://www.apple.com/newsroom/2026/12/micron-and-apple-expand-partnership-with-american-made-memory/,370,,154,https://news.ycombinator.com/item?id=50920167,2026-12-16T22:00:22+00:00
+50920909,Opensky – Open-source alternative to OpenAI Skydive,https://github.com/saadkamal/opensky,346,,95,https://news.ycombinator.com/item?id=50920909,2026-12-16T22:00:22+00:00
+50921547,Gemini Titanium,https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/,575,,273,https://news.ycombinator.com/item?id=50921547,2026-12-16T22:00:22+00:00
+50921788,Allstate has been attacked almost continuously by AI tools,https://www.allstate.com/serviceupdate,345,,275,https://news.ycombinator.com/item?id=50921788,2026-12-16T22:00:22+00:00
+50919789,Decoupling the Unix Dynamic Linker from the C Library,https://arxiv.org/abs/2612.23815,195,,69,https://news.ycombinator.com/item?id=50919789,2026-12-16T22:00:22+00:00
+50921426,"Google to pay $1B, let schools opt out of AI mode in FTC settlement",https://www.reuters.com/business/google-pay-1-billion-let-schools-opt-out-ai-mode-ftc-settlement-2026-12-16/,491,,204,https://news.ycombinator.com/item?id=50921426,2026-12-16T22:00:22+00:00
+50918356,Ubiquiti Introduces UniFi Remote and Hardware KVM,https://blog.ui.com/article/introducing-unifi-remote,257,,108,https://news.ycombinator.com/item?id=50918356,2026-12-16T22:00:22+00:00
+50917360,"Volumetric clouds in WebGL 2, rendered in real time in the browser",https://cloud-lab-lovis.vercel.app,419,,83,https://news.ycombinator.com/item?id=50917360,2026-12-16T22:00:22+00:00
+50924605,Missouri governor declares state of emergency over escalating cyber threats,https://governor.mo.gov/press-releases/archive/governor-kehoe-signs-executive-order-declaring-state-emergency-further,100,,56,https://news.ycombinator.com/item?id=50924605,2026-12-16T22:00:22+00:00
